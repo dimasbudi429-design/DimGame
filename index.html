@@ -7,7 +7,6 @@
     * {
       box-sizing: border-box;
     }
-
     body {
       font-family: 'Segoe UI', sans-serif;
       background: linear-gradient(135deg, #1d2671, #c33764);
@@ -18,7 +17,6 @@
       margin: 0;
       color: #fff;
     }
-
     .game {
       background: rgba(0,0,0,0.3);
       padding: 25px;
@@ -27,24 +25,20 @@
       text-align: center;
       width: 360px;
     }
-
     h1 {
       margin-bottom: 10px;
       color: #ffeb3b;
     }
-
     .status {
       font-size: 1.2rem;
       margin-bottom: 15px;
     }
-
     .board {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 10px;
       margin: 20px 0;
     }
-
     .cell {
       width: 100px;
       height: 100px;
@@ -58,33 +52,27 @@
       cursor: pointer;
       transition: all 0.2s ease;
     }
-
     .cell:hover {
       transform: scale(1.05);
       background: linear-gradient(145deg, #706fd3, #474787);
     }
-
     .cell.X {
       color: #ff5252;
       text-shadow: 0 0 10px rgba(255,82,82,0.8);
     }
-
     .cell.O {
       color: #40c4ff;
       text-shadow: 0 0 10px rgba(64,196,255,0.8);
     }
-
     .cell.win {
       background: linear-gradient(145deg, #00c853, #64dd17);
       color: #fff !important;
       animation: winFlash 0.6s infinite alternate;
     }
-
     @keyframes winFlash {
       from { opacity: 1; }
       to { opacity: 0.7; }
     }
-
     button {
       padding: 12px 25px;
       font-size: 1rem;
@@ -96,7 +84,6 @@
       cursor: pointer;
       transition: transform 0.2s, box-shadow 0.2s;
     }
-
     button:hover {
       transform: scale(1.1);
       box-shadow: 0 5px 15px rgba(255,87,34,0.6);
@@ -177,7 +164,6 @@
         }
       }
 
-      // seri
       if ([...cells].every(cell => cell.textContent !== "")) {
         statusText.textContent = " Hasil Seri!";
         gameActive = false;
@@ -197,4 +183,5 @@
 
 </body>
 </html>
+
 
